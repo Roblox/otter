@@ -5,5 +5,6 @@ rotrieve = { source = "roblox/rotriever", version = "0.5.13-alpha.4" }
 lest = { source = "Roblox/lest", version = "3.x.x" }
 rojo = { source = "Roblox/rojo-rbx-rojo", version = "7.2.1" }
 rbx-aged-cli = { source = "Roblox/rbx-aged-tool", version = "5.x.x" }
+lute = { source = "luau-lang/lute", version = "=1.0.1-nightly.20261202" }
 evaluate = { source = "Roblox/evaluate", version = "=0.3.1" }
 quantqual = { source = "Roblox/quantitative-quality-tools", version = "=0.8.0" }

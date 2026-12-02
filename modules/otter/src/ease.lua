@@ -163,7 +163,8 @@ local function ease(goalPosition: number, inputOptions: EaseOptions?): Goal<Ease
 
 	local easingFunction: (number, Enum.EasingStyle | { number }) -> number = if typeof(easingStyle) == "EnumItem"
 			or typeof(easingStyle) == "string"
-		then easingFunctions[easingStyle]
+		-- Engine styles Otter doesn't implement (e.g. Bezier, Spring) fall back to Linear
+		then easingFunctions[easingStyle] or linear
 		else cubicBezier
 
 	local function step(state: State & EaseState, dt: number): State & EaseState

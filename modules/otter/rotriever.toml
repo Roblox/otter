@@ -3,6 +3,7 @@ name = "Otter"
 version = { workspace = true }
 authors = ["Roblox"]
 license = "MIT"
+repository = "https://github.com/Roblox/otter-internal"
 content_root = "src"
 files = ["*", "!*.spec.lua", "!**/__tests__/**"]
 

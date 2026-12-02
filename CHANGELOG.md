@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+## 1.3.9
+* Fall back to Linear in `ease` for engine easing styles Otter doesn't implement (`Bezier`, `Spring`) instead of erroring.
+
 ## 1.1.1
 * Switch from applying updated properties on Heartbeat to applying them on RenderStepped.
 * Include benchmarks for spring animations for scrolling and resizing using both RunService.Heartbeat and RunService.RenderStepped. ([#57](https://github.com/Roblox/otter-internal/pull/57))
